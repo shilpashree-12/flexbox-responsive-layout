@@ -1,4 +1,4 @@
-Task 3 – Responsive Layout Using Flexbox
+## Task 3 – Responsive Layout Using Flexbox
 
 This project demonstrates a responsive webpage layout built using CSS Flexbox.
 It includes a navigation bar and multiple content cards aligned using flex
