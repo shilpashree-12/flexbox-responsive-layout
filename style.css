@@ -1,0 +1,76 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex; /* Enables Flexbox layout */
+    justify-content: space-between; /* Places logo on left and menu on right */
+    align-items: center; /* Vertically centers items */
+    padding: 15px 30px;
+    background-color: #333;
+    color: white;
+    flex-wrap: wrap; /* Allows items to wrap on small screens */
+}
+
+.logo {
+    font-size: 24px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex; /* Aligns navigation items horizontally */
+    gap: 20px; /* Adds space between nav items */
+    flex-wrap: wrap; /* Allows menu items to move to next line */
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Main Container */
+.container {
+    display: flex; /* Enables Flexbox for cards */
+    justify-content: center; /* Centers cards horizontally */
+    align-items: stretch; /* Makes cards equal height */
+    flex-wrap: wrap; /* Moves cards to next line on small screens */
+    gap: 20px; /* Space between cards */
+    padding: 40px;
+}
+
+/* Cards */
+.card {
+    background-color: #f4f4f4;
+    padding: 20px;
+    width: 250px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Footer */
+.footer {
+    display: flex; /* Enables Flexbox */
+    justify-content: center; /* Centers text horizontally */
+    align-items: center; /* Centers text vertically */
+    height: 60px;
+    background-color: #333;
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column; /* Stacks navbar items vertically */
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center; /* Centers menu items */
+    }
+}
